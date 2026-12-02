@@ -37,7 +37,7 @@ class _Classifier(nn.Module):
 
 def crop_dimensions(shapes):
     dimensions = np.percentile(shapes, 90, axis=0) // 32 * 32 + 32
-    scale = min(1.0, 256 / max(dimensions))
+    scale = min(1.0, 256 / float(max(dimensions)))
     # OSNet has two spatial downsampling stages below its stride-four stem.
     return tuple(max(16, int(value * scale)) for value in dimensions), scale
 
