@@ -7,6 +7,8 @@
 
 This is the official implementation of Segmentation tracking and clustering system enables accurate multi-animal tracking of social behaviors.
 
+The [standalone Python benchmark package](README-python.md) runs RTMDet, Farnebäck tracking, and OSNet identity assignment from a local video. It also replays cached masks.
+
 
 ## segTracker.ai
 
